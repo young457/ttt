@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المستشار القانوني - [اسمك هنا]</title>
+    <!-- تضمين جميع الأنماط (CSS) لضمان سهولة النشر -->
+    <style>
+        /* الأنماط العامة وإعادة التعيين */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            direction: rtl;
+            background-color: #f4f7f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .section {
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .section-heading {
+            font-size: 2.5rem;
+            color: #1a237e;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .section-heading::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 4px;
+            background-color: #4a69bd;
+            border-radius: 2px;
+        }
+
+        /* الهيدر (رأس الصفحة) */
+        .header {
+            background-color: #1a237e;
+            color: #ffffff;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            margin: 0;
+            font-weight: bold;
+        }
+
+        .header p {
+            font-size: 1.25rem;
+            margin: 0;
+            opacity: 0.8;
+        }
+
+        /* قسم التعريف (من أنا) */
+        .about-section {
+            background-color: #ffffff;
+        }
+        
+        .about-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #4a69bd;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-text {
+            max-width: 800px;
+        }
+
+        @media (min-width: 768px) {
+            .about-content {
+                flex-direction: row-reverse;
+                text-align: right;
+            }
+        }
+
+        /* قسم الخدمات */
+        .services-section {
+            background-color: #f4f7f9;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            text-align: right;
+        }
+
+        .service-card {
+            background-color: #ffffff;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            color: #1a237e;
+            margin-top: 0;
+            border-bottom: 2px solid #4a69bd;
+            padding-bottom: 0.5rem;
+        }
+
+        /* قسم التواصل */
+        .contact-section {
+            background-color: #ffffff;
+        }
+        
+        .contact-info {
+            font-size: 1.25rem;
+            margin-top: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .contact-info a {
+            color: #1a237e;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .contact-info a:hover {
+            color: #4a69bd;
+        }
+        
+        .contact-info span {
+            font-weight: bold;
+        }
+
+        /* الفوتر (تذييل الصفحة) */
+        .footer {
+            background-color: #1a237e;
+            color: #ffffff;
+            text-align: center;
+            padding: 1.5rem 0;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- بداية رأس الصفحة (Header) -->
+    <header class="header">
+        <div class="container">
+            <h1>المستشار القانوني</h1>
+            <p>حلول قانونية متكاملة لجميع احتياجاتك</p>
+        </div>
+    </header>
+
+    <!-- بداية المحتوى الرئيسي -->
+    <main>
+        <!-- قسم من أنا (About Me) -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-heading">من أنا</h2>
+                <div class="about-content">
+                    <img src="https://placehold.co/300x300/e0e0e0/1a237e?text=صورتك+الشخصية" alt="صورة المستشار القانوني" class="profile-photo">
+                    <div class="about-text">
+                        <p>
+                            مرحباً بكم في موقعي الشخصي. أنا مستشار قانوني متخصص في تقديم الاستشارات والحلول القانونية في مختلف المجالات. أهدف إلى توفير الدعم القانوني اللازم للشركات والأفراد، بما يضمن حقوقهم ويساعدهم على اتخاذ القرارات الصحيحة.
+                        </p>
+                        <p>
+                            لدي خبرة واسعة في صياغة العقود، تمثيل الشركات، والقضايا المتعلقة بالقانون المدني والتجاري. أؤمن بأن المعرفة القانونية هي أساس الحماية والتقدم.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الخدمات (Services) -->
+        <section id="services" class="section services-section">
+            <div class="container">
+                <h2 class="section-heading">الخدمات القانونية</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>الاستشارات القانونية</h3>
+                        <p>
+                            تقديم استشارات دقيقة وموثوقة في جميع التخصصات القانونية، لمساعدتك في فهم حقوقك وواجباتك.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <h3>صياغة العقود</h3>
+                        <p>
+                            إعداد وصياغة العقود القانونية بجميع أنواعها (تجاري، مدني، عقاري)، لضمان حمايتك من أي ثغرات.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <h3>تمثيل الشركات</h3>
+                        <p>
+                            توفير الدعم القانوني للشركات، بدءًا من التأسيس وحتى حل النزاعات، لضمان الامتثال للقوانين واللوائح.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <h3>قضايا الأحوال الشخصية</h3>
+                        <p>
+                            تقديم الاستشارات والتمثيل القانوني في قضايا الأسرة، مثل الزواج والطلاق والميراث.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <h3>حل النزاعات</h3>
+                        <p>
+                            المساعدة في حل النزاعات القانونية بشكل ودي أو قضائي، عبر التفاوض أو التقاضي.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <h3>المراجعات القانونية</h3>
+                        <p>
+                            مراجعة الوثائق والمستندات القانونية للتأكد من سلامتها وصحتها قبل التوقيع عليها.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم التواصل (Contact) -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-heading">تواصل معي</h2>
+                <p>
+                    يسعدني الإجابة على استفساراتك وتقديم المساعدة القانونية. لا تتردد في التواصل معي عبر الطرق التالية:
+                </p>
+                <div class="contact-info">
+                    <a href="mailto:info@yourdomain.com">
+                        <span>البريد الإلكتروني:</span> info@yourdomain.com
+                    </a>
+                    <a href="tel:+966555123456">
+                        <span>الهاتف:</span> +966 555 123 456
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- بداية تذييل الصفحة (Footer) -->
+    <footer class="footer">
+        <p>&copy; 2024 المستشار القانوني. جميع الحقوق محفوظة.</p>
+    </footer>
+</body>
+</html>
